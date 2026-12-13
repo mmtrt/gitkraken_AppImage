@@ -32,7 +32,7 @@ jobs:
       # Runs a set of commands using the runners shell
       - name: Build AppImage
         run: |
-          sudo apt update && sudo apt install zsync libfuse2 graphicsmagick-imagemagick-compat zsync -y
+          sudo apt update && sudo apt install zsync libfuse2 graphicsmagick zsync -y
           ./pkg2appimage gitkraken.yml
 
           export ARCH="$(uname -m)"
